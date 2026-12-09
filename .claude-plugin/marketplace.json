@@ -1,0 +1,14 @@
+{
+  "name": "charlesdabard",
+  "owner": {
+    "name": "Charles Dabard",
+    "url": "https://github.com/charlesDabard"
+  },
+  "plugins": [
+    {
+      "name": "francais-controle",
+      "source": "./",
+      "description": "Français technique contrôlé pour Claude Code : un skill, une commande /francais-controle et un output style."
+    }
+  ]
+}

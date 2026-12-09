@@ -1,0 +1,23 @@
+{
+  "name": "francais-controle",
+  "displayName": "Français contrôlé",
+  "version": "0.1.0",
+  "description": "Français technique contrôlé pour les agents : procédures, messages d'erreur, descriptions d'outils et documentation. Inspiré d'ASD-STE100 et du français rationalisé du GIFAS.",
+  "author": {
+    "name": "Charles Dabard",
+    "url": "https://github.com/charlesDabard"
+  },
+  "homepage": "https://github.com/charlesDabard/asdstr100-fr",
+  "repository": "https://github.com/charlesDabard/asdstr100-fr",
+  "license": "MIT",
+  "keywords": [
+    "asd-ste100",
+    "francais",
+    "francais-controle",
+    "francais-rationalise",
+    "gifas",
+    "controlled-language",
+    "claude-code",
+    "agent-skills"
+  ]
+}
