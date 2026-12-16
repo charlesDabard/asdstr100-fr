@@ -1,12 +1,15 @@
 ---
-description: Réécrit le texte donné, ou la réponse précédente, en français technique contrôlé.
+description: "Simplifie et réécrit un texte, ou la réponse précédente, en français technique contrôlé clair et sans ambiguïté. Usage: /simplifie [texte]"
+argument-hint: "[texte à simplifier]"
 ---
 
-Réécris le texte cible en **français technique contrôlé**.
+Applique le skill `francais-controle` et réécris le texte cible en **français technique contrôlé**.
 
-Si l'utilisateur a donné du texte après la commande, réécris ce texte. Sinon, réécris ta réponse précédente.
+Si du texte suit la commande, réécris ce texte : $ARGUMENTS
 
-Applique ces règles :
+Sinon, réécris ta réponse précédente.
+
+Règles à appliquer :
 
 1. Une instruction fait 20 mots au maximum. Une description fait 25 mots au maximum.
 2. Une instruction par phrase. Un seul niveau de subordination.

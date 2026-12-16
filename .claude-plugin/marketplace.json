@@ -9,7 +9,7 @@
     {
       "name": "francais-controle",
       "source": "./",
-      "description": "Français technique contrôlé pour Claude Code : un skill, une commande /francais-controle et un output style."
+      "description": "Français technique contrôlé pour Claude Code et OpenCode : un skill, une commande /simplifie et un output style."
     }
   ]
 }

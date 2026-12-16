@@ -4,7 +4,7 @@
 
 Un skill pour Claude Code, OpenCode, Codex et les autres agents qui parlent le standard Agent Skills. Il réécrit le français dense, nominalisé et hésitant en français technique contrôlé, inspiré d'ASD-STE100 et du français rationalisé du GIFAS.
 
-Le dépôt s'appelle `asdstr100-fr`. Le skill s'appelle `francais-controle`.
+Le dépôt s'appelle `asdstr100-fr`. Le skill s'appelle `francais-controle`. La commande s'appelle `/simplifie`.
 
 ## Exemple de transformation
 
@@ -72,7 +72,27 @@ Aucun de ces projets n'endosse ce dépôt. Aucun texte de l'ASD, du STEMG ou du 
 /plugin install francais-controle@charlesdabard
 ```
 
-Le plugin apporte trois choses : le skill `francais-controle`, la commande `/francais-controle` et l'output style `Français contrôlé`.
+Le plugin apporte trois choses : le skill `francais-controle`, la commande `/simplifie` et l'output style `Français contrôlé`.
+
+### OpenCode
+
+Ajouter le dossier `skills` du dépôt à `skills.paths` dans `~/.config/opencode/opencode.json` :
+
+```json
+{
+  "skills": {
+    "paths": ["/chemin/vers/asdstr100-fr/skills"]
+  }
+}
+```
+
+Puis copier la commande dans le dossier des commandes globales :
+
+```
+cp commands/simplifie.md ~/.config/opencode/command/simplifie.md
+```
+
+Relancer OpenCode. La commande `/simplifie` est disponible et le skill `francais-controle` se charge aussi tout seul.
 
 ### Skills CLI
 
@@ -97,15 +117,18 @@ Le même bloc fonctionne dans `~/.codex/AGENTS.md`, dans `.cursorrules` et dans 
 
 ## Utiliser
 
-Le skill se déclenche quand on demande du français technique clair, une réécriture sans ambiguïté, un message d'erreur lisible ou une procédure contrôlée.
+Le skill se déclenche sur « simplifie », « clarifie », « rends plus clair » et « explique simplement ». Il se déclenche aussi sur un texte dense, long, administratif ou jargonneux. Il répond aux demandes de français contrôlé, de français technique clair et de réécriture sans ambiguïté.
 
 ```
+Simplifie ce paragraphe.
+Clarifie ce message d'erreur.
+Rends cette procédure plus claire, sans jargon.
 Réécris ce message d'erreur en français contrôlé.
 Applique francais-controle à cette procédure.
 Désambiguïse cette description d'outil.
 ```
 
-La commande `/francais-controle` réécrit le texte collé après elle, ou la réponse précédente. L'output style `Français contrôlé` s'applique à toute une session.
+La commande `/simplifie` réécrit le texte collé après elle, ou la réponse précédente. L'output style `Français contrôlé` s'applique à toute une session.
 
 ## Les deux registres
 
