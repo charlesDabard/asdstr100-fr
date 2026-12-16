@@ -1,8 +1,8 @@
 {
   "name": "francais-controle",
   "displayName": "Français contrôlé",
-  "version": "0.1.0",
-  "description": "Français technique contrôlé pour les agents : procédures, messages d'erreur, descriptions d'outils et documentation. Inspiré d'ASD-STE100 et du français rationalisé du GIFAS.",
+  "version": "0.2.0",
+  "description": "Français technique contrôlé pour les agents : commande /simplifie, skill francais-controle, output style, procédures, messages d'erreur, descriptions d'outils et documentation. Inspiré d'ASD-STE100 et du français rationalisé du GIFAS.",
   "author": {
     "name": "Charles Dabard",
     "url": "https://github.com/charlesDabard"
@@ -18,6 +18,7 @@
     "gifas",
     "controlled-language",
     "claude-code",
+    "opencode",
     "agent-skills"
   ]
 }

@@ -1,8 +1,8 @@
 ---
 name: francais-controle
-description: "Réécrit ou produit du français technique contrôlé pour les textes qu'un agent ou un humain doit lire sans ambiguïté : procédures, messages d'erreur, descriptions d'outils, instructions entre agents, prompts système, documentation. Déclencheurs : français contrôlé, français technique clair, désambiguïser, réécrire sans ambiguïté, appliquer francais-controle, STE français, français rationalisé. Pas pour le marketing, la fiction ou les textes où la nuance est le contenu."
+description: "Simplifie, clarifie et réécrit tout texte français dense, long, administratif, jargonneux ou ambigu en français technique contrôlé : phrases courtes, une idée par phrase, voix active, condition avant la commande, sans changer les faits. À utiliser dès qu'on demande de simplifier, clarifier, raccourcir, vulgariser, désambiguïser, rendre compréhensible ou réécrire sans ambiguïté un texte, une explication, une procédure, une consigne, un message d'erreur, une documentation, un README, un prompt, une description d'outil, une réponse ou une instruction entre agents. Déclencheurs fréquents : simplifie, clarifie, rends plus clair, explique simplement, en clair, en français simple, français contrôlé, français technique clair, langage compréhensible, sans jargon, trop compliqué, trop long, pas clair, reformule simplement, applique francais-controle, STE français, français rationalisé. Ne pas utiliser pour le marketing, la fiction ou les textes où la nuance est le contenu."
 metadata:
-  version: 0.1.0
+  version: 0.2.0
 ---
 
 # Français contrôlé
@@ -13,6 +13,8 @@ Le lecteur visé est un agent, un traducteur ou un humain fatigué. Il lit chaqu
 
 ## Quand l'utiliser
 
+- L'utilisateur demande de simplifier, clarifier, raccourcir, vulgariser ou rendre un texte compréhensible.
+- Un texte français est dense, long, administratif, jargonneux ou ambigu.
 - Une procédure, une notice ou une consigne de sécurité doit être exécutée sans erreur.
 - Un message d'erreur, un statut ou un journal doit être compris sans contexte.
 - Une description d'outil, un prompt système ou une instruction entre agents doit être parsée par une machine.
