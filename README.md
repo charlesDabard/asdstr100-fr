@@ -6,6 +6,39 @@ Un skill pour Claude Code, OpenCode, Codex et les autres agents qui parlent le s
 
 Le dépôt s'appelle `asdstr100-fr`. Le skill s'appelle `francais-controle`.
 
+## Exemple de transformation
+
+Un paragraphe comme on en lit dans les annonces internes, en une seule phrase de 152 mots :
+
+```
+Dans le cadre de la mise en œuvre de la nouvelle politique de gestion des identités et des accès, il est important de noter que, afin de garantir un niveau de sécurité optimal et de permettre une meilleure traçabilité des opérations effectuées sur les systèmes d'information, il a été procédé à une refonte complète du mécanisme d'authentification, lequel s'appuie désormais sur une vérification en deux étapes devant être préalablement configurée par les utilisateurs concernés, étant entendu que, dans l'hypothèse où cette configuration ne serait pas effective dans les plus brefs délais, l'accès aux ressources applicatives pourrait potentiellement être restreint, sans que cela ne puisse être imputé à la direction des systèmes d'information ; les demandes de dérogation éventuelles devront quant à elles être formulées auprès du service compétent, accompagnées des éléments justificatifs nécessaires à l'instruction de la demande, la validation finale relevant de la responsabilité du responsable de la sécurité des systèmes d'information.
+```
+
+Le même contenu en français contrôlé, en dix phrases de vingt mots au plus :
+
+> Une nouvelle politique de gestion des identités et des accès s'applique. Le mécanisme d'authentification a été refondu pour renforcer la sécurité et améliorer la traçabilité des opérations sur les systèmes d'information. Il utilise maintenant une vérification en deux étapes. Les utilisateurs concernés doivent configurer cette vérification à l'avance.
+>
+> Si la vérification n'est pas active rapidement, l'accès aux ressources applicatives peut être restreint. Cette restriction ne peut pas être imputée à la direction des systèmes d'information.
+>
+> Pour demander une dérogation, suivre ces étapes :
+>
+> 1. Envoyer la demande de dérogation au service compétent.
+> 2. Joindre les justificatifs nécessaires à l'instruction de la demande.
+>
+> Le responsable de la sécurité des systèmes d'information valide la demande.
+
+| Texte d'origine | Français contrôlé | Ce qui change |
+|---|---|---|
+| `Dans le cadre de la mise en œuvre de la nouvelle politique de gestion des identités et des accès, il est important de noter que` | Une nouvelle politique de gestion des identités et des accès s'applique. | Formule creuse supprimée. La nominalisation « mise en œuvre » redevient le verbe « s'applique ». |
+| `afin de garantir un niveau de sécurité optimal et de permettre une meilleure traçabilité des opérations effectuées sur les systèmes d'information, il a été procédé à une refonte complète du mécanisme d'authentification` | Le mécanisme d'authentification a été refondu pour renforcer la sécurité et améliorer la traçabilité des opérations sur les systèmes d'information. | Le verbe support devient « a été refondu ». « afin de » devient « pour ». L'adjectif de valorisation disparaît. |
+| `lequel s'appuie désormais sur une vérification en deux étapes devant être préalablement configurée par les utilisateurs concernés` | Il utilise maintenant une vérification en deux étapes. Les utilisateurs concernés doivent configurer cette vérification à l'avance. | Le relatif « lequel » devient « il ». Une idée par phrase. Le passif avec agent devient actif. |
+| `étant entendu que, dans l'hypothèse où cette configuration ne serait pas effective dans les plus brefs délais, l'accès aux ressources applicatives pourrait potentiellement être restreint` | Si la vérification n'est pas active rapidement, l'accès aux ressources applicatives peut être restreint. | Conditionnel et subjonctif retirés. La condition précède la conséquence. « pourrait potentiellement » devient « peut » : la possibilité reste. |
+| `sans que cela ne puisse être imputé à la direction des systèmes d'information ;` | Cette restriction ne peut pas être imputée à la direction des systèmes d'information. | Le point-virgule devient un point. « cela » est remplacé par « cette restriction ». |
+| `les demandes de dérogation éventuelles devront quant à elles être formulées auprès du service compétent, accompagnées des éléments justificatifs nécessaires à l'instruction de la demande` | Pour demander une dérogation, suivre ces étapes. 1. Envoyer la demande de dérogation au service compétent. 2. Joindre les justificatifs nécessaires à l'instruction de la demande. | Le passif et le futur deviennent l'infinitif d'ordre. Une action par étape. Les réserves vides disparaissent. |
+| `la validation finale relevant de la responsabilité du responsable de la sécurité des systèmes d'information.` | Le responsable de la sécurité des systèmes d'information valide la demande. | La nominalisation « relevant de la responsabilité de » devient le verbe « valide ». L'acteur est nommé en tête. |
+
+Ce qui ne change pas : « peut être restreint » garde la possibilité et n'affirme pas la restriction. « rapidement » reste aussi vague que « dans les plus brefs délais ». La direction des systèmes d'information n'est pas désignée comme responsable. Le service compétent n'est pas nommé, comme dans la source. Aucun délai, aucun chiffre et aucun identifiant ne sont ajoutés.
+
 ## Pourquoi
 
 Le français produit par un modèle accumule quatre tics. Il nominalise (« procéder à la vérification de »). Il empile les réserves (« il est important de noter que cela peut potentiellement »). Il enchaîne les propositions avec des participes présents (« permettant de réduire »). Il mélange les registres. Un lecteur fatigué, un agent qui parse une description d'outil ou un traducteur ne peuvent pas demander ce que la phrase voulait dire.
